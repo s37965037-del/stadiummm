@@ -1,0 +1,6 @@
+{
+  "name": "StadiumIQ",
+  "description": "StadiumIQ is an AI-powered operations and fan-experience platform for the FIFA World Cup 2026, integrating navigation, crowd management, accessibility, transportation, sustainability, and real-time decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
